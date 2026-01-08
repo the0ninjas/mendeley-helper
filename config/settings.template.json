@@ -1,0 +1,15 @@
+{
+  "client_id": "YOUR_CLIENT_ID",
+  "client_secret": "YOUR_CLIENT_SECRET",
+  "redirect_uri": "http://localhost:53682/callback",
+  "target_group_id": "",
+  "target_group_name": "My Research Group",
+  "target_folder_id": "",
+  "target_folder_name": "To Read",
+  "excel_path": "C:/path/to/mendeley_library.xlsx",
+  "sheet_name": "Papers",
+  "poll_interval_seconds": 60,
+  "refresh_token": ""
+}
+
+
